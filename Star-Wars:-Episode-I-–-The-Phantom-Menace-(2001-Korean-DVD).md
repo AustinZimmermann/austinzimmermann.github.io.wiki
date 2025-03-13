@@ -1,4 +1,4 @@
-<table>
+<table align="right">
 <tbody>
 <tr>
 <td colspan="2" align="center" style="font-size: 125%;">
