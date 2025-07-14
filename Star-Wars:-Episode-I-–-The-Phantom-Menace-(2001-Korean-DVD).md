@@ -48,7 +48,6 @@
 
 # Image Gallery
 ## Artwork
-<figure>
-    <img src="https://images.45worlds.com/f/dv/star-wars-episode-i-the-phantom-menace-20th-century-fox-23-dv.jpg" width="155px"><br>
-    <figcaption>Back cover</figcaption>
-</figure>
+<div><ul> 
+<li style="display: inline-block;"><img src="https://images.45worlds.com/f/dv/star-wars-episode-i-the-phantom-menace-20th-century-fox-23-dv.jpg" width="155px"><br>Back cover</li>
+</ul></div>
