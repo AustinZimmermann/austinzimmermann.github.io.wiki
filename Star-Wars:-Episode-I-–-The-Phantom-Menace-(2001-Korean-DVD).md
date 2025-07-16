@@ -1,12 +1,16 @@
 ![](https://images.45worlds.com/f/dv/star-wars-episode-i-the-phantom-menace-56-dv.jpg)<br>Front cover
 
+_**Star Wars: Episode I – The Phantom Menace**_ (Korean: 스타워즈 에피소드 1: 보이지 않는 위험, RR: _Seuta Wojeu Episodeu Won: Boiji Anneun Wiheom_) is a 1999 film directed by George Lucas.
+
+It was released on a 2-disc DVD set on November 8, 2001 in South Korea.
+
 # Profile
 * Title: _**Star Wars: Episode I – The Phantom Menace**_
 * Title (Korea): **스타워즈 에피소드 1: 보이지 않는 위험**
 * Release date: November 8, 2001 (South Korea)
 * Region code: 3 (NTSC)
 * Publisher: 20th Century Fox Home Entertainment
-* No. of discs: 2
+* <abbr title="Number">No.</abbr> of discs: 2
 * Running time: 136 minutes
 * Technical specifications: 2.35:1 (Widescreen)
 * Audio: English 5.1 Dolby Surround EX
