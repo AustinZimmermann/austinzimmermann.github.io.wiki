@@ -1,1 +1,1 @@
-Welcome to the DVD-Database wiki!
+Welcome to my wiki!
