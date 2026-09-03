@@ -1,0 +1,41 @@
+'''Larkin Avenue''' is a local street located in [[Dauphin County, Pennsylvania|Dauphin County]], [[Pennsylvania]].<!-- Update municipality/county details as appropriate -->
+
+== Route description ==
+Larkin Avenue runs primarily through a residential area in [[Lower Paxton Township, Dauphin County, Pennsylvania|Lower Paxton Township]], near [[Harrisburg, Pennsylvania|Harrisburg]]. It features two-lane undivided residential traffic, connecting local side streets and providing access to single-family neighborhoods.
+
+== Major intersections ==
+The entire road is in [[Dauphin County, Pennsylvania|Dauphin County]].
+
+{{PA int top}}
+{{PA int
+| county = Dauphin
+| cspan = 3
+| location = Lower Paxton Township
+| lspan = 3
+| type = 
+| mile = 0.0
+| road = <!-- Southern/Western terminus street name -->
+| notes = Southern terminus
+}}
+{{PA int
+| mile = 
+| road = <!-- Major cross street -->
+| notes = 
+}}
+{{PA int
+| mile = 
+| road = <!-- Northern/Eastern terminus street name -->
+| notes = Northern terminus
+}}
+{{PA int bottom}}
+
+== See also ==
+* [[Pennsylvania]]
+* U.S. roads
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:Larkin Avenue}}
+[[Category:Streets in Pennsylvania]]
+[[Category:Transportation in Dauphin County, Pennsylvania]]
