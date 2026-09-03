@@ -1,1 +1,1 @@
-Welcome to the austinzimmermann.github.io wiki!
+Welcome to the wiki!
