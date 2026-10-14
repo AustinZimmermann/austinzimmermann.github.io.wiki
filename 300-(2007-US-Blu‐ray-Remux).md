@@ -1,7 +1,7 @@
-# 300 (2007 Blu-ray Remux)
+# 300 (2007 US Blu-ray Remux)
 
-**Item URL:** `https://archive.org/details/300-2007-bluray-remux`  
-**Identifier:** `300-2007-bluray-remux`  
+**Item URL:** `https://archive.org/details/300-2007-us-bluray-remux`  
+**Identifier:** `300-2007-us-bluray-remux`  
 **Title:** 300  
 **Creator / Studio:** Warner Home Video / Warner Bros. Pictures  
 **Director:** Zack Snyder  
